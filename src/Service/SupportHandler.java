@@ -6,4 +6,11 @@ public abstract class SupportHandler implements Handler {
     public void setNext(Handler handler){
         this.handler = handler;
     }
+
+    @Override
+    public void handle(String issue){
+        if (handler != null){
+            handler.handle(issue);
+        }
+    }
 }
