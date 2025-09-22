@@ -17,8 +17,4 @@ public class Klanten {
     public Map<String, Integer> getPeopleMap() {
         return peopleMap;
     }
-
-    public void printMap() {
-        peopleMap.forEach((name, value) -> System.out.println(name + ": " + value));
-    }
 }
