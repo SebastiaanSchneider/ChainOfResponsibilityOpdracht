@@ -1,12 +1,29 @@
 package Service;
 
-public class MiddleHandler extends SupportHandler{
+import java.util.Map;
+
+public class MiddleHandler extends SupportHandler {
+    private final Map<String, Integer> peopleMap = new Klanten().getPeopleMap();
+    private final int MAX_APPROVAL = 500;
+
     @Override
-    public void handle(String issue) {
-        if (issue.equalsIgnoreCase("software bug")) {
-            System.out.println("MiddenSupport: Ik heb je bug opgelost!");
-        } else if (handler != null) {
-            handler.handle(issue);
+    public void handle(String name, int amount){
+        if(peopleMap.containsKey(name)) {
+            if (amount <= MAX_APPROVAL) {
+                System.out.println("Manager: Ik ga het voor je oppakken!");
+                if (amount <= peopleMap.get(name)) {
+                    System.out.println("De aanvraag is goedgekeurd!\n");
+                } else {
+                    System.out.println("De aanvraag is afgekeurd.\n");
+                }
+            } else {
+                if (handler != null) {
+                    System.out.println("Manager: ik geef het probleem voor je door.\n");
+                    handler.handle(name, amount);
+                }
+            }
+        } else {
+            System.out.println("Persoon niet gevonden.\n");
         }
     }
 }

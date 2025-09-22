@@ -8,9 +8,9 @@ public abstract class SupportHandler implements Handler {
     }
 
     @Override
-    public void handle(String issue){
+    public void handle(String name, int amount){
         if (handler != null){
-            handler.handle(issue);
+            handler.handle(name, amount);
         }
     }
 }

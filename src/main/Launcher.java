@@ -12,8 +12,11 @@ public class Launcher {
         simpleHandler.setNext(middleHandler);
         middleHandler.setNext((advancedHandler));
 
-        simpleHandler.handle("password aanpassen");
-        simpleHandler.handle("software bug");
-        simpleHandler.handle("Iets totaal anders");
+        new Klanten();
+
+        simpleHandler.handle("Sebastiaan", 75);
+        simpleHandler.handle("Michel", 120);
+        simpleHandler.handle("Melissa", 250);
+        simpleHandler.handle("Kim", 4000);
     }
 }
