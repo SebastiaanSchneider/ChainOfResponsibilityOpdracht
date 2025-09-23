@@ -9,9 +9,9 @@ public class Klanten {
 
     public Klanten() {
         peopleMap = new HashMap<>();
-        peopleMap.put("Sebastiaan", 60);
-        peopleMap.put("Melissa", 650);
-        peopleMap.put("Kim", 3500);
+        peopleMap.put("Alice", 60);
+        peopleMap.put("Bob", 650);
+        peopleMap.put("Charlie", 3500);
     }
 
     public Map<String, Integer> getPeopleMap() {

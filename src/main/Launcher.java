@@ -14,9 +14,9 @@ public class Launcher {
 
         new Klanten();
 
-        simpleHandler.handle("Sebastiaan", 75);
-        simpleHandler.handle("Michel", 120);
-        simpleHandler.handle("Melissa", 250);
-        simpleHandler.handle("Kim", 4000);
+        simpleHandler.handle("Alice", 75);
+        simpleHandler.handle("Jan", 120);
+        simpleHandler.handle("Bob", 250);
+        simpleHandler.handle("Charlie", 4000);
     }
 }
